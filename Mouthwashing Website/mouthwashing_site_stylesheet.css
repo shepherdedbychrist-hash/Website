@@ -1,0 +1,40 @@
+@charset "utf-8";
+
+html{
+	background-color: rgba(70,112,108,1);
+	
+}
+
+h2{
+	text-align: center;
+	font-size: 50px;
+}
+
+p{
+	text-align: auto;
+}
+
+.main-header{
+	color: rgba(202,255,246,1);
+	font-size: 50px;
+}
+
+.curly-header{
+	color: rgba(26,151,157,1);
+	text-align: right;
+	margin-right: 90px;
+	margin-bottom: 10px;
+}
+.curly-text {
+	font-size: 30px;
+	color: rgba(26,151,157,1);
+}
+.curly-border {
+	border: 15px solid;
+	border-image: linear-gradient(45deg,rgba(26,151,157,1),rgba(225,228,36,1)) 30 stretch;
+}
+div.curly-section {
+	background: linear-gradient(45deg,rgba(217,255,251,1),rgba(255,229,132,1));
+	margin-top: 30px;
+	color: white;
+}
